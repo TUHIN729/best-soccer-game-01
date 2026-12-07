@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Cup — Lantern Night Soccer</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070a18;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    padding: 12px;
+    text-align: center;
+  }
+  canvas {
+    display: block;
+    width: min(960px, 96vw);
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 60px rgba(255, 180, 60, 0.18), 0 8px 40px rgba(0, 0, 0, 0.6);
+    cursor: crosshair;
+  }
+  p {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 13px;
+    margin: 10px 0 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="660"></canvas>
+  <p>Ember Cup — an original lantern-night soccer game. WASD move · Shift sprint · Space shoot · X or click pass · Tab switch · Enter kick off.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
